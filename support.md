@@ -1,7 +1,7 @@
 ﻿# Perfect Timing: Precision — Support
 
-
-**Contact:** DevRoseStudios@gmail.com. We aim to reply within 3-5 working days.
+**Developer:** DevRose Studios
+**Contact:** [DevRoseStudios@gmail.com](mailto:DevRoseStudios@gmail.com). We aim to reply within 3–5 working days.
 
 ## Frequently asked questions
 
@@ -9,27 +9,27 @@
 Tap anywhere while the needle is inside the target. Each hit scores a point. A miss, or a tap outside the
 target, ends the run.
 
+**Do I need an internet connection?**
+No. Perfect Timing: Precision is played entirely offline.
+
+**Where is my high score saved?**
+On your device. It appears on the main menu and is kept between sessions. Deleting the app also deletes it.
+
+**Is there an online leaderboard?**
+Not in the current version. Some pre-release test builds had one, but it isn't part of the public release.
+
 **What happens if a call or notification interrupts me?**
-The run pauses. Press Resume, and play continues after a 3-2-1 countdown.
+The game pauses. Press Resume, and play continues after a 3-2-1 countdown.
 
-**Why isn't my score on the leaderboard?**
-Scores are sent and verified when your device is online. Runs played offline are queued and sent later.
-Check your connection, then reopen the leaderboard. If the game says an update is required, update it from
-the App Store to keep ranking online. Offline play always works.
+**How do I adjust the sound?**
+Open Settings. Music and sound effects have separate volume controls.
 
-**How do I change my username?**
-Open the leaderboard and choose your username. Usernames must be 3–16 characters long, and can only be
-changed occasionally.
-
-**How do I delete my online data?**
-Open Settings > Delete Online Data. This removes your anonymous online account, username, runs and
-leaderboard entries. Your best score on this device is kept. Read the
-[privacy policy](privacy.html) for details.
-
-**How do I report an offensive username?**
-Email DevRoseStudios@gmail.com with the username and the leaderboard (daily, weekly or all-time) where you saw it.
+**I played a test build with the online leaderboard. How do I delete that data?**
+If your test build has Settings > Delete Online Data, use it. Otherwise, email
+[DevRoseStudios@gmail.com](mailto:DevRoseStudios@gmail.com) with your username, or with the approximate dates
+you played if you never chose one. We need to verify that the data is yours before deleting it, so we may ask
+for more details. See the [privacy policy](privacy.html).
 
 **Does the game collect personal data?**
-Only an anonymous profile for the online leaderboard. There are no ads, no purchases, no analytics and no
-tracking. See the [privacy policy](privacy.html).
-
+No. The current version collects no data, and has no ads, purchases, analytics or tracking. See the
+[privacy policy](privacy.html).

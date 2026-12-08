@@ -1,96 +1,74 @@
 ﻿# Perfect Timing: Precision — Privacy Policy
 
-
 **Effective date:** 7 December 2026
 **Developer:** DevRose Studios ("we", "us")
-**Contact:** DevRoseStudios@gmail.com
+**Contact:** [DevRoseStudios@gmail.com](mailto:DevRoseStudios@gmail.com)
 
-Perfect Timing: Precision is a free game with no advertising, no in-app purchases, no analytics and no
-tracking. This policy explains the limited data the game uses to run its online leaderboard.
+Perfect Timing: Precision is a free, offline game with no advertising, no in-app purchases, no analytics and
+no tracking.
 
-## Summary
+## The current version collects no data
 
-- You don't need to register manually, and we never ask for your name, email address, phone number, contacts or
-  location.
-- To take part in the online leaderboard, the game creates an **anonymous online profile** for your device.
-- We use this data only to run the leaderboard and to protect it from cheating and abuse. We never sell it,
-  share it for advertising or use it to track you.
-- You can delete your online data at any time in **Settings > Delete Online Data**.
+Version 1.0.0, the public App Store release, doesn't connect to the internet and collects no personal data.
+It has no online leaderboard, no accounts and no usernames. Everything the game stores stays on your device:
 
-## Data stored on your device
+- your best score;
+- your music and sound effect volumes, and your interface preferences.
 
-The game stores these files in its private app storage on your device. They never leave it, except where
-described in the next section:
+This data never leaves your device, and we can't see it. Deleting the app removes it.
 
-- your best score, volume levels and interface preferences;
-- your online sign-in, which is encrypted;
-- a copy of your username, and your queued and unsent leaderboard runs.
+The **Privacy Policy** and **Support** buttons in Settings open these web pages in your device's browser. The
+game itself sends nothing.
 
-Deleting the app removes all of them.
+The game uses no third-party services, SDKs, analytics or advertising networks.
 
-## Data sent to our online service
+## The online leaderboard in earlier test builds
 
-When your device can connect, the game sends the following to our online service:
+Before the public release, some pre-release TestFlight test builds included an online leaderboard. The public
+release doesn't include it. If you played one of those test builds while connected to the internet, our
+online service may still hold the data below. It is hosted by **Supabase**
+([supabase.com](https://supabase.com)) in US East (Ohio), United States.
 
-| Data | Why | How long we keep it |
+| Data | Purpose | Retention |
 | --- | --- | --- |
-| **Anonymous user ID**, a random identifier created for your device, not derived from your device or identity | Links your scores and username to your profile | Until you delete your online data |
-| **Username**, which you choose and which is shown publicly on the leaderboard | Displays your rank | Until you change it or delete your online data |
-| **Gameplay data**: each eligible run's score, the timing of your taps (used to replay and verify the run on our server), the run's start and end times, the game version and the platform (for example "ios") | Verifies scores and runs the daily, weekly and all-time leaderboards | Run records are normally deleted within about a week. The run behind each personal best is kept, with your profile, until you delete your online data. |
-| **A one-way, keyed hash of your IP address.** We never store your IP address itself, and the hash cannot be reversed to reveal it. | Limits how often new profiles can be created, to prevent abuse | Deleted after 2 days |
+| An anonymous user ID: a random identifier, not derived from your device or identity | Linked your scores and username | Kept until deleted on request |
+| The username you chose, which was shown on the leaderboard | Displayed your rank | Kept until deleted on request |
+| Gameplay data: each run's score, the timing of your taps (used to verify the run on our server), the run's start and end times, the game version and the platform | Verified scores and ran the leaderboards | Run records are normally deleted within about a week. The run behind each personal best is kept until deleted on request. |
+| A one-way, keyed hash of your IP address. Your IP address itself was never stored. | Limited abuse of profile creation | Deleted after 2 days |
 
-Practice and test runs are never sent.
-
-The leaderboard is public. Other players can see your username, rank and scores.
-
-## Service providers
-
-Our online service is hosted by **Supabase** ([supabase.com](https://supabase.com)) in US East (Ohio), United States. Supabase
-processes this data on our behalf to provide the database and server functions. As part of operating the
-service it may briefly keep standard technical request logs, such as IP addresses and timestamps. See
+This data was never sold, never shared for advertising and never used for tracking. Supabase processes it on
+our behalf, and may briefly keep standard technical request logs, such as IP addresses and timestamps. See
 Supabase's privacy policy at [supabase.com/privacy](https://supabase.com/privacy).
 
-The game uses no other third-party services, SDKs, analytics or advertising networks.
+Communication with the service was encrypted (HTTPS), and the data is protected by access controls so that
+only our server functions can read it.
 
-## Deleting your data
+### Deleting data from earlier test builds
 
-Open **Settings > Delete Online Data** and confirm. This permanently deletes, from our service:
+- **In the test build:** if your test build has **Settings > Delete Online Data**, use it. It permanently
+  deletes your anonymous account, username, runs and leaderboard entries.
+- **By email:** otherwise, email [DevRoseStudios@gmail.com](mailto:DevRoseStudios@gmail.com) with your
+  username, or with the approximate dates you played if you never chose one. Because test-build profiles are
+  anonymous, we need to verify that the data is yours before deleting it. We may ask for additional
+  information, such as the dates and scores of your runs, and we won't delete data whose ownership can't be
+  verified. Once ownership is verified, we'll delete the data within 30 days and confirm by email.
 
-- your anonymous online account and your username;
-- your runs;
-- your entries on every leaderboard.
+## If online features return
 
-The best score stored on your device is kept. If you play online again, the game creates a new, unrelated
-anonymous profile.
-
-If the game can no longer sign in on your device, or you've deleted the app without deleting your data first,
-email DevRoseStudios@gmail.com with your username. We may require additional information to verify ownership before deleting the data.
-
-## Moderation
-
-Usernames are checked against a list of blocked words. We may rename, hide or remove usernames and scores
-that are offensive or impersonate others, or that come from cheating or abuse, and we may block the profiles
-responsible. To report a username, email DevRoseStudios@gmail.com.
+If a future update brings back an online leaderboard, we'll update this policy before that update is
+released. The updated policy will explain what data is collected and how to delete it.
 
 ## Children
 
-The game is suitable for general audiences. It doesn't knowingly collect personal information from children,
-and asks for none beyond the anonymous data described above. A child's username is visible on the public
-leaderboard, so parents may ask us to remove it at DevRoseStudios@gmail.com.
-
-## Security
-
-All communication with our service is encrypted (HTTPS). The online sign-in is stored encrypted on your
-device. Server data is protected by access controls, and only our server functions can read it.
+The game is suitable for general audiences. The current version collects no information from anyone,
+including children.
 
 ## Your rights
 
-Depending on where you live, you may have the right to access, correct or delete your data, or to object to
-how we use it. Use Settings > Delete Online Data, or contact us at DevRoseStudios@gmail.com. We'll reply within 30 days.
+Depending on where you live, you may have the right to access, correct or delete personal data held about you,
+or to object to how it is used. To make a request, email
+[DevRoseStudios@gmail.com](mailto:DevRoseStudios@gmail.com). We'll reply within 30 days.
 
 ## Changes
 
-If we change this policy, we'll update the effective date above. If a change affects how your data is used,
-we'll also announce it in the game's release notes.
-
-
+If we change this policy, we'll update the effective date above.
